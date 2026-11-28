@@ -34,6 +34,17 @@
 \renewcommand{\bottomfraction}{0.75} 
 \renewcommand{\textfraction}{0.2} 
 
+% --- revision marking ----------------------------------------
+\newif\ifshowrevision
+\showrevisiontrue          % 最終稿では \showrevisionfalse
+
+\ifshowrevision
+  \newenvironment{revision}[1][ForestGreen]{\color{#1}}{}
+\else
+  \newenvironment{revision}[1][ForestGreen]{}{}
+\fi
+% --------------------------------------------------------------
+
 \begin{document}
 
 % ===== Title and Authors =====
