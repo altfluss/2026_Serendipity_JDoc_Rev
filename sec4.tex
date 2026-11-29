@@ -19,15 +19,19 @@ gas averages how molecules move; $\mathcal{X}$ averages how people feel a
 work. It is a continuous vector space, and every work that could be made
 holds a unique position $x \in \mathcal{X}$.
 
-A point of $\mathcal{X}$ carries the unique quality of one work, so we call a
-point a \textit{quality}. Qualities also share aspects---jazz-ness, or a
-quiet mood. We borrow a word for such a shared aspect: a \textit{quale}. A
-quality is thus the whole of one work; a quale is one aspect running across
-many works. Three axioms follow, and the third tells how a quale lies in
+\begin{revision}[red]
+A point of $\mathcal{X}$ carries the unique character of one work: the work
+as a whole, not any one attribute. We call such a point a \textit{character}.
+Works of different character still share aspects---jazz-ness, or a quiet
+mood. We borrow a word for such a shared aspect: a \textit{quale}. A
+character is thus the whole of one work; a quale is one aspect running across
+many works.%
+\end{revision}
+Three axioms follow, and the third tells how a quale lies in
 $\mathcal{X}$.
 
 \begin{description}
-    \item[\textbf{(Axiom 1) Sufficiency.}] The quality of a work carries what
+    \item[\textbf{(Axiom 1) Sufficiency.}] The \rev[red]{character} of a work carries what
           people feel in it---as far as the connotation we mean to reach.
     \item[\textbf{(Axiom 2) Similarity.}] $\mathcal{X}$ carries an inner
           product $\langle x, x' \rangle$, and it grows monotonically
@@ -85,7 +89,7 @@ things~\citep{Grand2022975}.
     \caption{
         \textbf{Base spectrum (fiber/warp) and induced spectrum (section/weft).}
         Panels (a)--(c) picture the ideal content space $\mathcal{X}$; each
-        point is the quality of one work. We take the color example literally:
+        point is the \rev[red]{character} of one work. We take the color example literally:
         the spectrum is given by hue; each quale manifold consists of colors
         having the same hue.
         (a) A base qualia spectrum: the manifolds vary continuously along the
@@ -127,7 +131,7 @@ throughout.} The two spectra weave one cloth, and the bundle is their product
 manifold $\mathcal{U} \times \mathcal{V}$. The fibers of the base run one way,
 indexed by $u$\rev{: these are the \textit{warp}, given to us already}. The
 sections run across, indexed by $v$\rev{: these are the \textit{weft}, which we
-thread one by one}. The qualities are the cloth.
+thread one by one}. \rev[red]{Every point of the cloth is one character.}
 
 The warp is given, then, and the weft is ours to choose. Infinitely many
 threadings fit, and the data alone cannot choose among them (panel (b)): the
@@ -143,8 +147,9 @@ We need an inductive bias. Ours has two parts.
 
 \noindent
 Bias 1 makes a quale common: $v$ says the same thing wherever it sits on the
-base. Bias 2 makes it faithful: by Axiom 2, a short weft joins the qualities
-that feel most alike, so each section is spun from like qualities throughout.
+base. Bias 2 makes it faithful: by Axiom 2, a short weft joins \rev[red]{the points
+that feel most alike, so each section is spun from points of like character}
+throughout.
 The two together form one inductive bias, and we call it the \textit{optimal
     transport bias} (OT bias), since shortest total length is the problem of optimal
 transport. The OT bias leaves one bundle: disentangled by Bias 1, taut by
