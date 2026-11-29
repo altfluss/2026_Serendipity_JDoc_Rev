@@ -61,8 +61,8 @@ sound alone: we embed ten-second excerpts from across each track with
 CLAP~\citep{Wu2023}, a joint audio--text encoder, and average them. The result
 is normalized to unit norm and reduced by PCA to ten dimensions. These
 embeddings and the genre tags are all the modeling uses. The artists' own
-tags---instrument, mood, and theme---stay held out. They read the space
-afterward.
+tags---instrument, mood, and theme---stay held out. \rev{Instead, they} read
+the space afterward.
 
 \paragraph{The learned bundle.}
 Figure~\ref{fig:mtg_otfb} shows the collection modeled by the OT-FB{}.
@@ -80,7 +80,7 @@ $\mathcal{X}$ now share one coordinate system, and each line is a
 rabbit hole: five works, one per genre, standing at the same $v$.
 
 Both results satisfy Bias 1: in (c) as in (d), $v$ runs independently
-of the genre. Bias 1 alone leaves the floors unaligned. Bias 2 aligns
+of the genre. Bias 1 alone \rev{therefore} leaves the floors unaligned. Bias 2 aligns
 them, minimizing the total length of the weft.
 
 
@@ -234,7 +234,7 @@ names a point; the tags gathered there do.
 The tags have read $\mathcal{V}$ as a continuous spectrum. Connotation
 itself, though, is known by hearing rather than by words. It lies in
 what the works gathered at one point have in common, and no single
-word holds it. The tags cannot name it; they let the seeker guess what
+word holds it. The tags cannot name it\rev{, but} they let the seeker guess what
 a point holds, and a guess is enough to start walking.
 
 What $\mathcal{V}$ holds follows from the facet. Genre was the only
@@ -382,7 +382,7 @@ $u$ and leaves $v$ where it was: the connotation is kept.
 \paragraph{The facet map.}
 Figure~\ref{fig:wikiart}(b) shows the denotation space $\mathcal{U}$:
 the floor--room arrangement of the library. Two facets went in as bare
-labels, and each axis returned an order.
+labels, \rev{yet} each axis returned an order.
 
 Style runs in the order of its dates, Baroque to Cubism, though no
 date entered the modeling. The spacing is uneven: Expressionism and
