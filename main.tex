@@ -40,8 +40,10 @@
 
 \ifshowrevision
   \newenvironment{revision}[1][ForestGreen]{\color{#1}}{}
+  \newcommand{\rev}[2][ForestGreen]{\textcolor{#1}{#2}}   % 文中用
 \else
   \newenvironment{revision}[1][ForestGreen]{}{}
+  \newcommand{\rev}[2][ForestGreen]{#2}
 \fi
 % --------------------------------------------------------------
 
