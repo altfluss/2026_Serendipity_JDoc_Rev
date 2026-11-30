@@ -2,9 +2,9 @@
 \section{Geometrical Form: The Facet-induced Connotation Space}\label{sec:mathematics}
 
 So far, denotation came first, and connotation lay beyond it. Now we reverse the
-view. We begin with the nameless world of content data, and watch what a name
-does there. One name is enough: a single facet. \rev{From that one name we
-derive the space of what it cannot name}, and we define that space in
+view. \rev{We begin with the nameless world of content data. Then we give that world
+one facet, e.g., genre, and watch what the facet does there. From that facet
+we derive the space of what it cannot name}, and we define that space in
 geometry, not in words.
 
 
@@ -27,8 +27,7 @@ mood. We borrow a word for such a shared aspect: a \textit{quale}. A
 character is thus the whole of one work; a quale is one aspect running across
 many works.%
 \end{revision}
-Three axioms follow, and the third tells how a quale lies in
-$\mathcal{X}$.
+\rev{On the ideal content space $\mathcal{X}$, we postulate three axioms.}
 
 \begin{description}
     \item[\textbf{(Axiom 1) Sufficiency.}] The \rev[red]{character} of a work carries what
@@ -42,9 +41,9 @@ $\mathcal{X}$.
 \end{description}
 
 \noindent
-Axiom 3 turns sharing into a matter of degree. The density peaks on the manifold
-and decays away from it: a work may carry a quale strongly, weakly, or hardly at
-all. The manifold is the geometry of the quale, and we call it the \textit{quale
+\rev{Axiom 3 tells how a quale lies in $\mathcal{X}$: works that carry the quale
+spread around the manifold, and the more strongly a work carries it, the nearer
+it lies to the manifold. Sharing a quale is thus a matter of degree.} The manifold is the geometry of the quale, and we call it the \textit{quale
     manifold}---an idealized principal manifold, carrying the dominant structure of
 the density and smooth enough to move along.
 
@@ -137,9 +136,9 @@ thread one by one. The bundle is the cloth they weave, and each of its points is
 \end{revision}
 
 The warp is given, then, and the weft is ours to choose. Infinitely many
-threadings fit, and the data alone cannot choose among them (panel (b)): the
-ill-posedness of Section~\ref{subsec:disentanglement}~\citep{Locatello20197247}.
-We \rev{therefore} need an inductive bias. Ours has two parts.
+threadings fit, and the data alone cannot choose among them (panel (b)).
+\rev{This is the ill-posedness of Section~\ref{subsec:disentanglement}}~\citep{Locatello20197247}.
+\rev{To resolve it, therefore, we need} an inductive bias. Ours has two parts.
 
 \begin{description}
     \item[\textbf{(Bias 1) Independence.}] The density over the bundle
@@ -149,18 +148,20 @@ We \rev{therefore} need an inductive bias. Ours has two parts.
 \end{description}
 
 \noindent
-Bias 1 makes \rev{the quale at $v$} common: $v$ says the same thing wherever it sits on the
-base. Bias 2 makes it faithful: by Axiom 2, a short weft joins \rev[red]{the points
-that feel most alike, so each section is spun from points of like character}
-throughout.
-The two together form one inductive bias, and we call it the \textit{optimal
-    transport bias} (OT bias), since shortest total length is the problem of optimal
-transport. The OT bias leaves \rev{an essentially unique bundle, disentangled
-by Bias 1 and taut by Bias 2}. We call that bundle an \textit{optimal transport fiber bundle} (OT-FB),
-and its induced spectrum carries the \textit{common qualia} of the base
-(panel (c)). Keep $\mathcal{V}$ low-dimensional, and it holds the principal
-common qualia---those with least error, as in PCA{}. Finally, we obtain the
-disentangled representation (panel (d)).
+\rev{Bias 1 means that the weft runs independently of the warp, as it must to
+weave a cloth: every weft thread passes evenly through all the warp threads,
+and vice versa. Bias 1 alone, however, leaves the weft twisted and bent. Bias 2
+pulls the cloth taut: the weft runs straight, shortest in total, and the weave
+lines up. By Axiom 2, a straight weft joins the points that feel most alike.
+Each weft thread is then an optimal transport from warp to warp, so we call the
+two biases together the \textit{optimal transport bias} (OT bias). The OT bias
+leaves an essentially unique bundle, an \textit{optimal transport fiber bundle}
+(OT-FB), and its induced spectrum carries the \textit{common qualia} of the base
+(panel (c)).} Finally, we obtain the disentangled representation (panel (d)).
+
+\rev{In practice, we keep $\mathcal{V}$ low-dimensional. The OT-FB then leaves
+the least residual error, in the same sense as PCA{}, and its induced spectrum
+holds the \textit{principal} common qualia.}
 
 
 %%% Subsection 4.2 %%%
