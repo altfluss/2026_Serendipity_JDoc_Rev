@@ -54,16 +54,16 @@ painting, and read the connotation space that each one gives.}
 \label{subsec:music_library}
 
 \paragraph{Setup.}
-The first library is built from MTG-Jamendo~\citep{Bogdanov2019}, a collection
-of openly licensed music. The artists tag their own uploads. Five
-genres---classical, jazz, rock, electronic, and folk---enter the library, one
-thousand tracks each, and no track names two of them. The content data come from
-sound alone: we embed ten-second excerpts from across each track with
-CLAP~\citep{Wu2023}, a joint audio--text encoder, and average them. The result
-is normalized to unit norm and reduced by PCA to ten dimensions. These
-embeddings and the genre tags are all the modeling uses. The artists' own
-tags---instrument, mood, and theme---stay held out. \rev{Instead, they} read
-the space afterward.
+\rev{The music library takes its content data from sound alone, embedded by
+CLAP~\citep{Wu2023}, a joint audio--text encoder. For each track, we embed
+ten-second excerpts from across the track and average them; the result is
+normalized to unit norm and reduced by PCA to ten dimensions. The tracks come
+from MTG-Jamendo~\citep{Bogdanov2019}, a collection of openly licensed music
+whose artists tag their own uploads. The genre tags give the facet: five genres,
+i.e., classical, jazz, rock, electronic, and folk, enter the library with one
+thousand tracks each, and no track carries two of them. These embeddings and the
+genre tags are all the modeling uses. The artists' other tags, i.e., instrument,
+mood, and theme, stay held out; instead, they read the space afterward.}
 
 \paragraph{The learned bundle.}
 Figure~\ref{fig:mtg_otfb} shows the collection modeled by the OT-FB{}.
