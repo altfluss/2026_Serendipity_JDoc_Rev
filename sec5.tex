@@ -327,7 +327,7 @@ filled, with up to two hundred paintings each and nearly nine thousand in all
 \rev{(see Figure~\ref{fig:wikiart}(b))}. \rev{Each painting is resized whole to 224 by 224, never cropped,
 and its embedding is} normalized to unit norm, centered, and reduced by PCA to
 ten dimensions.
-These embeddings and the two labels are all the modeling uses.
+These embeddings and the two \rev{descriptors} are all the modeling uses.
 
 Three probes read \rev{$\mathcal{V}$} afterwards, and none took part in building
 it. BLIP~\citep{Li202212888} describes each painting in a sentence, and the
@@ -385,8 +385,8 @@ $u$ and leaves $v$ where it was: the connotation is kept.
 
 \paragraph{The facet map.}
 Figure~\ref{fig:wikiart}(b) shows the denotation space $\mathcal{U}$:
-the floor--room arrangement of the library. Two facets went in as bare
-labels, \rev{yet} each axis returned an order.
+the floor--room arrangement of the library. Two facets went in as
+\rev{unordered descriptors}, \rev{yet} each axis returned an order.
 
 Style runs in the order of its dates, Baroque to Cubism, though no
 date entered the modeling. The spacing is uneven: Expressionism and
