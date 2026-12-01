@@ -321,10 +321,10 @@ later, in a train station. Here it lies under his feet.
 by CLIP ViT-B/32~\citep{Radford20218748,Cherti20232818}. The paintings come
 from} WikiArt, a community-curated encyclopedia of visual art. Here two facets are given at once: style and subject. Nine styles,
 from Baroque to Cubism, meet six subjects such as landscape and portrait, and
-every painting carries one name from each: \textit{Impressionism--landscape},
-for instance. All fifty-four combinations are filled, with up to two hundred
-paintings each and nearly nine thousand in all; Figure~\ref{fig:wikiart}(b)
-names them. \rev{Each painting is resized whole to 224 by 224, never cropped,
+every painting carries \rev{a pair of descriptors, one style and one subject}:
+\textit{Impressionism--landscape}, for instance. All fifty-four combinations are
+filled, with up to two hundred paintings each and nearly nine thousand in all
+\rev{(see Figure~\ref{fig:wikiart}(b))}. \rev{Each painting is resized whole to 224 by 224, never cropped,
 and its embedding is} normalized to unit norm, centered, and reduced by PCA to
 ten dimensions.
 These embeddings and the two labels are all the modeling uses.
