@@ -55,13 +55,13 @@ painting, and read the connotation space that each one gives.}
 
 \paragraph{Setup.}
 \rev{The music library takes its content data from sound alone, embedded by
-CLAP~\citep{Wu2023}. For each track, we embed
-ten-second excerpts from across the track and average them; the result is
-normalized to unit norm and reduced by PCA to ten dimensions. The tracks come
-from MTG-Jamendo~\citep{Bogdanov2019}, a collection of openly licensed music
-whose artists tag their own uploads. The genre tags give the facet: five genres,
-i.e., classical, jazz, rock, electronic, and folk, enter the library with one
-thousand tracks each, and no track carries two of them. These embeddings and the
+CLAP~\citep{Wu2023}. The tracks come from MTG-Jamendo~\citep{Bogdanov2019}, a
+collection of openly licensed music whose artists tag their own uploads. The
+genre tags give the facet: five genres, i.e., classical, jazz, rock, electronic,
+and folk, enter the library with one thousand tracks each, and no track carries
+two of them. For each track, we embed ten-second excerpts from across the track
+and average them; the result is normalized to unit norm and reduced by PCA to
+ten dimensions. These embeddings and the
 genre tags are all the modeling uses. The artists' other tags, i.e., instrument,
 mood, and theme, stay held out; instead, they read the space afterward.}
 
@@ -317,16 +317,16 @@ later, in a train station. Here it lies under his feet.
 \subsection{A Painting Library from Image, Style, and Subject}
 
 \paragraph{Setup.}
-The second library is built from WikiArt, a community-curated encyclopedia of
-visual art. Here two facets are given at once: style and subject. Nine styles,
+\rev{The painting library takes its content data from the image alone, embedded
+by CLIP ViT-B/32~\citep{Radford20218748,Cherti20232818}. The paintings come
+from} WikiArt, a community-curated encyclopedia of visual art. Here two facets are given at once: style and subject. Nine styles,
 from Baroque to Cubism, meet six subjects such as landscape and portrait, and
 every painting carries one name from each: \textit{Impressionism--landscape},
 for instance. All fifty-four combinations are filled, with up to two hundred
 paintings each and nearly nine thousand in all; Figure~\ref{fig:wikiart}(b)
-names them. The content data come from the image alone: each painting is resized
-whole to 224 by 224, never cropped, and embedded by CLIP
-ViT-B/32~\citep{Radford20218748,Cherti20232818},
-then normalized to unit norm, centered, and reduced by PCA to ten dimensions.
+names them. \rev{Each painting is resized whole to 224 by 224, never cropped,
+and its embedding is} normalized to unit norm, centered, and reduced by PCA to
+ten dimensions.
 These embeddings and the two labels are all the modeling uses.
 
 Three probes read \rev{$\mathcal{V}$} afterwards, and none took part in building
