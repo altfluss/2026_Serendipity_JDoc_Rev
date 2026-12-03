@@ -1,6 +1,6 @@
 # ==== ターゲットファイル ====
 # 'latexmk' コマンドで両方ビルドする
-@default_files = ('main.tex', 'supplements.tex');
+@default_files = ('jdoc1.tex', 'supplements.tex');
 
 # ==== pdflatex モード用 ====
 $latex     = 'pdflatex -synctex=1 -interaction=nonstopmode -file-line-error -output-directory=build';
